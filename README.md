@@ -11,15 +11,13 @@ Soon to be available in [Nims](https://nim-lang.org) [package manager](https://w
  
 1. Clone and change directory
 ```Bash
-git clone https://github.com/NikoooGD/LineHX && cd LinehX
+git clone https://github.com/NikoooGD/LineHX && cd LineHX
 ```
 2. Compile
 ```Bash
-# For MacOS
+# For MacOS and Linux
 nim c -d:release -o:install install.nim
 
-# For Arch Linux
-nim c -d:release -o:install install.nim
 ```
 3. run
 ```Bash
