@@ -1,6 +1,6 @@
 # LineHX
 A pre-configured [Helix](https://github.com/helix-editor/helix) distro for arch linux using plugin enabled [Helix-steel](https://github.com/v1ctorio/helix-steel).
-Run by first cloning the [Repo](https://github.com/NikoooGD/LineHX/edit/main/) and then follow the given instructions or Download it from [Releases](https://github.com/NikoooGD/LineHX/releases).
+Run by first cloning the [Repo](https://github.com/NikoooGD/LineHX/edit/main/) and then follow the given instructions.
 Soon to be available in [Nims](https://nim-lang.org) [package manager](https://www.nimpackages.com/)
 **Windows version in testing**
 
