@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=LineHX
+Comment=Helix, configured - your second brain
+Exec=foot --app-id linehx -e hx
+Terminal=false
+Icon=helix
+Categories=Development;TextEditor;
+StartupWMClass=linehx

@@ -1,0 +1,2 @@
+[language-server.hexcolor-lsp]
+command = "hexcolor_lsp"
